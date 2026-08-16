@@ -1,0 +1,27 @@
+{
+  "name": "pdfguruextension",
+  "version": "0.1.0",
+  "private": true,
+  "description": "PDFguru Chrome extension — collect screenshots locally and turn them into PDFs.",
+  "scripts": {
+    "dev": "vite --config extension/vite.config.ts",
+    "build": "vite build --config extension/vite.config.ts"
+  },
+  "dependencies": {
+    "@dnd-kit/core": "^6.3.1",
+    "@dnd-kit/sortable": "^10.0.0",
+    "@dnd-kit/utilities": "^3.2.2",
+    "jspdf": "^4.2.1",
+    "react": "19.2.8",
+    "react-dom": "19.2.8"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.2.6",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "^5",
+    "vite": "^6.4.3"
+  }
+}
